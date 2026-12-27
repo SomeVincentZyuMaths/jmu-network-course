@@ -1,0 +1,6 @@
+{
+  "name": "信道复用实验室",
+  "description": "常见的复用技术之我见：FDM 频分、TDM 时分、WDM 波分与 CDM 码分复用交互式原理动画与应用场景对比",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
